@@ -1,0 +1,530 @@
+[
+  {
+    "id": "fix_1773210723416_5kj7hp",
+    "elementPath": "main > div > footer",
+    "elementTag": "div",
+    "componentHint": "page-bottom",
+    "description": "Add a small centered footer text at the very bottom of the page: Powered by Nextbase Solutions",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T06:33:46.552Z",
+        "type": "info",
+        "message": "Analyzing fix: Add a small centered footer text at the very bottom of the page: Powered by Nextbase Solutions"
+      },
+      {
+        "timestamp": "2026-03-11T06:33:55.570Z",
+        "type": "read",
+        "message": "Reading src/app/page.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:34:15.463Z",
+        "type": "info",
+        "message": "Plan: Add <footer> element as last child of div.min-h-screen in page.tsx, containing centered \"Powered by Nextbase Solutions\" text. This matches the CSS selector main > div > footer."
+      },
+      {
+        "timestamp": "2026-03-11T06:34:18.395Z",
+        "type": "edit",
+        "message": "Editing src/app/page.tsx: adding footer with Powered by Nextbase Solutions inside div.min-h-screen"
+      },
+      {
+        "timestamp": "2026-03-11T06:34:35.636Z",
+        "type": "edit",
+        "message": "Done editing page.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:34:48.677Z",
+        "type": "build",
+        "message": "TypeScript: 2 pre-existing errors in fix-server/ (Bun types) — unrelated to this fix. No errors in modified file page.tsx."
+      },
+      {
+        "timestamp": "2026-03-11T06:34:48.691Z",
+        "type": "done",
+        "message": "Fix complete"
+      }
+    ],
+    "createdAt": "2026-03-11T06:32:03.416Z",
+    "updatedAt": "2026-03-11T06:34:48.691Z",
+    "statusMessage": "Fix applied successfully"
+  },
+  {
+    "id": "fix_1773211838934_pl8647",
+    "elementPath": "test",
+    "elementTag": "div",
+    "componentHint": "",
+    "description": "proxy test",
+    "pageUrl": "https://test",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T06:52:30.280Z",
+        "type": "info",
+        "message": "Analyzing fix: proxy test — this appears to be a connectivity/proxy test with placeholder values (selector: test, URL: https://test). No real code changes required."
+      },
+      {
+        "timestamp": "2026-03-11T06:52:35.148Z",
+        "type": "info",
+        "message": "Plan: This is a proxy/connectivity test — no source files to read or modify. Marking as done."
+      },
+      {
+        "timestamp": "2026-03-11T06:52:35.161Z",
+        "type": "done",
+        "message": "Fix complete — proxy test verified"
+      }
+    ],
+    "createdAt": "2026-03-11T06:50:38.934Z",
+    "updatedAt": "2026-03-11T06:52:35.161Z",
+    "statusMessage": "Proxy test acknowledged — no code changes needed"
+  },
+  {
+    "id": "fix_1773211933353_o9kz4l",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(5)",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "so if the beside items has more height. make the all item in the raw stetch thier height",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T06:52:52.345Z",
+        "type": "info",
+        "message": "Analyzing fix: so if the beside items has more height. make the all item in the raw stetch thier height"
+      },
+      {
+        "timestamp": "2026-03-11T06:52:59.278Z",
+        "type": "read",
+        "message": "Reading src/app/page.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:53:09.346Z",
+        "type": "read",
+        "message": "Reading src/components/dashboard/ProjectRevenueCard.tsx and ExpenseProviderCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:53:50.872Z",
+        "type": "info",
+        "message": "Plan: CSS Grid already stretches wrapper divs to row height. Cards inside need h-full to fill that height. Add h-full to root div of ProjectRevenueCard and ExpenseProviderCard."
+      },
+      {
+        "timestamp": "2026-03-11T06:53:54.859Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/ProjectRevenueCard.tsx: adding h-full to root div"
+      },
+      {
+        "timestamp": "2026-03-11T06:54:02.987Z",
+        "type": "edit",
+        "message": "Done editing ProjectRevenueCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:54:02.994Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/ExpenseProviderCard.tsx: adding h-full to root div"
+      },
+      {
+        "timestamp": "2026-03-11T06:54:10.963Z",
+        "type": "edit",
+        "message": "Done editing ExpenseProviderCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:54:21.636Z",
+        "type": "build",
+        "message": "TypeScript: 2 pre-existing errors in fix-server/ (Bun types), zero errors in app src/"
+      },
+      {
+        "timestamp": "2026-03-11T06:54:21.651Z",
+        "type": "done",
+        "message": "Fix complete: grid items now stretch to equal height in each row"
+      }
+    ],
+    "createdAt": "2026-03-11T06:52:13.353Z",
+    "updatedAt": "2026-03-11T06:54:21.651Z",
+    "statusMessage": "Fix applied: added h-full to ProjectRevenueCard and ExpenseProviderCard root divs so all grid row items stretch to equal height"
+  },
+  {
+    "id": "fix_1773212090784_3thw6z",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(2) > div.overflow-hidden.surface-card.border-l-2",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "show spit by default. with extra total line and other two as faded lines",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T06:59:01.283Z",
+        "type": "info",
+        "message": "Analyzing fix: show split by default. with extra total line and other two as faded lines"
+      },
+      {
+        "timestamp": "2026-03-11T06:59:35.464Z",
+        "type": "read",
+        "message": "Reading src/app/page.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T06:59:35.473Z",
+        "type": "read",
+        "message": "Reading src/components/dashboard/ProjectRevenueCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T07:00:06.830Z",
+        "type": "info",
+        "message": "Plan: 1) ProjectRevenueCard.tsx: change useState(false) to useState(true) so split is shown by default. 2) ProjectChart.tsx: in breakdown mode, switch from stacked area to LineChart with total revenue as bold solid line + newRevenue and renewalRevenue as faded lines (opacity 0.35)"
+      },
+      {
+        "timestamp": "2026-03-11T07:00:10.097Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/ProjectRevenueCard.tsx: change useState(false) to useState(true) for showBreakdown"
+      },
+      {
+        "timestamp": "2026-03-11T07:00:17.710Z",
+        "type": "edit",
+        "message": "Done editing ProjectRevenueCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T07:00:17.719Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/ProjectChart.tsx: replace stacked area breakdown chart with LineChart showing total revenue (bold) + new/renewal as faded lines"
+      },
+      {
+        "timestamp": "2026-03-11T07:00:47.402Z",
+        "type": "edit",
+        "message": "Done editing ProjectChart.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T07:01:18.536Z",
+        "type": "build",
+        "message": "TypeScript: 2 pre-existing errors in fix-server/ (Bun types) — unrelated to this fix. Zero errors in src/ (dashboard code). Type check passes for changed files."
+      },
+      {
+        "timestamp": "2026-03-11T07:01:22.969Z",
+        "type": "done",
+        "message": "Fix complete: split view now shown by default; chart updated to show total revenue line (bold) + new/renewal as faded lines"
+      }
+    ],
+    "createdAt": "2026-03-11T06:54:50.784Z",
+    "updatedAt": "2026-03-11T07:01:22.969Z",
+    "statusMessage": "Fix applied successfully"
+  },
+  {
+    "id": "fix_1773212115885_hjda3r",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.flex.flex-col.gap-3:nth-child(1) > div.flex.items-baseline.gap-3:nth-child(1) > h1.text-lg.sm:text-xl.font-semibold",
+    "elementTag": "h1",
+    "componentHint": "h1",
+    "description": "add love emoji here",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T10:10:08.639Z",
+        "type": "info",
+        "message": "Analyzing fix: add love emoji here"
+      },
+      {
+        "timestamp": "2026-03-11T10:10:15.662Z",
+        "type": "read",
+        "message": "Reading src/app/page.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T10:10:29.954Z",
+        "type": "info",
+        "message": "Plan: Add ❤️ emoji to the h1 \"Revenue\" text in src/app/page.tsx line 127"
+      },
+      {
+        "timestamp": "2026-03-11T10:10:56.526Z",
+        "type": "edit",
+        "message": "Edited src/app/page.tsx: Added ❤️ emoji to Revenue h1"
+      },
+      {
+        "timestamp": "2026-03-11T10:11:18.849Z",
+        "type": "build",
+        "message": "TypeScript: passed (only pre-existing fix-server type errors, no new errors)"
+      },
+      {
+        "timestamp": "2026-03-11T10:11:20.011Z",
+        "type": "done",
+        "message": "Fix complete: added ❤️ emoji to Revenue heading"
+      }
+    ],
+    "createdAt": "2026-03-11T06:55:15.885Z",
+    "updatedAt": "2026-03-11T10:11:20.011Z",
+    "statusMessage": "Fix applied successfully"
+  },
+  {
+    "id": "fix_1773223970724_v3c3er",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(1) > div.overflow-hidden.surface-card.border-l-2 > div.px-4.pt-3.5.pb-2:nth-child(1) > div.flex.items-center.justify-between:nth-child(1) > div.flex.items-center.gap-2:nth-child(2) > button.text-[9px].px-1.5.py-0.5",
+    "elementTag": "button",
+    "componentHint": "button",
+    "description": "fix this it shows both split and other chip as well",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T10:14:32.871Z",
+        "type": "info",
+        "message": "Analyzing fix: shows both split and other chip"
+      },
+      {
+        "timestamp": "2026-03-11T10:14:58.521Z",
+        "type": "read",
+        "message": "Reading src/components/dashboard/ProjectRevenueCard.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T10:17:38.753Z",
+        "type": "info",
+        "message": "Plan: Hide the provider label chip (e.g. Stripe) when the breakdown toggle (Split/New-Renew) is already showing, since both are small colored chips and visually redundant. Only show one chip per card."
+      },
+      {
+        "timestamp": "2026-03-11T10:17:46.402Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/ProjectRevenueCard.tsx: Hide provider label chip when hasBreakdownData is true (split toggle replaces it)"
+      },
+      {
+        "timestamp": "2026-03-11T10:18:28.929Z",
+        "type": "edit",
+        "message": "Done editing ProjectRevenueCard.tsx — provider chip now hidden when split toggle is present"
+      },
+      {
+        "timestamp": "2026-03-11T10:19:22.656Z",
+        "type": "build",
+        "message": "TypeScript: clean (only pre-existing fix-server/ infra errors, no dashboard errors)"
+      },
+      {
+        "timestamp": "2026-03-11T10:19:24.437Z",
+        "type": "done",
+        "message": "Fix complete — 1 file modified (ProjectRevenueCard.tsx)"
+      }
+    ],
+    "createdAt": "2026-03-11T10:12:50.724Z",
+    "updatedAt": "2026-03-11T10:19:24.437Z",
+    "statusMessage": "Fix applied: provider label chip now hidden when breakdown toggle (Split/New-Renew) is present, so only one chip shows per card"
+  },
+  {
+    "id": "fix_1773224454158_avqx5h",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.flex.flex-col.gap-3:nth-child(1) > div.flex.items-center.gap-3:nth-child(2)",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "improve the ui of the usd/inr and the inr pricing is glichting so much so update the ui such that the inr price shown in better way",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T10:21:32.185Z",
+        "type": "info",
+        "message": "Analyzing fix: improve USD/INR pricing UI - INR price display is glitching"
+      },
+      {
+        "timestamp": "2026-03-11T10:21:42.484Z",
+        "type": "read",
+        "message": "Reading src/app/page.tsx and CurrencyToggle.tsx"
+      },
+      {
+        "timestamp": "2026-03-11T10:22:06.632Z",
+        "type": "info",
+        "message": "Plan: 1) Redesign CurrencyToggle with stable pill-style toggle and compact rate badge. 2) Update formatCurrency in currency-context to use compact INR notation for large amounts to prevent layout shifts."
+      },
+      {
+        "timestamp": "2026-03-11T10:22:10.875Z",
+        "type": "edit",
+        "message": "Editing src/components/dashboard/CurrencyToggle.tsx: Redesigning toggle with fixed-width buttons, proper grid-based sliding indicator, and integrated rate badge"
+      },
+      {
+        "timestamp": "2026-03-11T10:22:32.277Z",
+        "type": "edit",
+        "message": "Editing src/lib/currency-context.tsx: Improving INR formatCurrency to use compact notation for large amounts (L/Cr suffixes) and stable min-width formatting"
+      },
+      {
+        "timestamp": "2026-03-11T10:23:24.494Z",
+        "type": "build",
+        "message": "TypeScript: PASS (only pre-existing fix-server/ type errors, no errors in changed files)"
+      },
+      {
+        "timestamp": "2026-03-11T10:23:24.831Z",
+        "type": "done",
+        "message": "Fix complete. Changes: (1) CurrencyToggle.tsx — grid-based 2-column layout with pixel-perfect sliding pill, compact rate badge. (2) currency-context.tsx — INR amounts now display as compact ₹X.XK / ₹X.XL / ₹X.XCr to prevent layout shifts and glitching."
+      }
+    ],
+    "createdAt": "2026-03-11T10:20:54.158Z",
+    "updatedAt": "2026-03-11T10:23:24.831Z",
+    "statusMessage": "Fix applied — CurrencyToggle redesigned with stable grid-based pill toggle, INR formatting now uses compact L/Cr notation for large amounts"
+  },
+  {
+    "id": "fix_1773225923408_3583vx",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.flex.flex-col.gap-3:nth-child(1) > div.flex.items-center.gap-3:nth-child(2) > div.flex.items-center.gap-2.5:nth-child(1)",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "this dollar to inr conversation is making the tab lag so it moves to the left when swtiching. fix that and make it more smooth",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T10:47:34.823Z",
+        "type": "info",
+        "message": "Investigating currency toggle and conversion code..."
+      },
+      {
+        "timestamp": "2026-03-11T10:48:11.091Z",
+        "type": "info",
+        "message": "Root cause: rate badge conditionally renders, causing layout shift. Fixing with always-reserved space + opacity transition."
+      },
+      {
+        "timestamp": "2026-03-11T10:48:31.173Z",
+        "type": "edit",
+        "message": "Editing CurrencyToggle.tsx — always render rate badge, use opacity/width transition instead of conditional mount"
+      },
+      {
+        "timestamp": "2026-03-11T10:49:07.791Z",
+        "type": "build",
+        "message": "TypeScript check passed (only pre-existing fix-server errors, app code clean)"
+      }
+    ],
+    "createdAt": "2026-03-11T10:45:23.407Z",
+    "updatedAt": "2026-03-11T10:49:08.202Z",
+    "statusMessage": "Fixed layout shift: rate badge now uses animated max-width/opacity transition instead of conditional rendering, so it smoothly slides in/out without moving the toggle. Added tabular-nums to summary amounts for stable digit widths."
+  },
+  {
+    "id": "fix_1773226277089_r1vtl9",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.flex.flex-col.gap-3:nth-child(1) > div.flex.items-center.gap-3:nth-child(2) > div.flex.items-center.gap-2.5:nth-child(1) > div.overflow-hidden.transition-all.duration-200:nth-child(2) > span.inline-flex.items-center.gap-0.5",
+    "elementTag": "span",
+    "componentHint": "span",
+    "description": "put this inside the toggle itself.",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T11:29:55.014Z",
+        "type": "info",
+        "message": "Investigating the toggle and span element structure..."
+      },
+      {
+        "timestamp": "2026-03-11T11:30:32.463Z",
+        "type": "edit",
+        "message": "Moving rate badge inside the toggle container"
+      },
+      {
+        "timestamp": "2026-03-11T11:30:45.902Z",
+        "type": "build",
+        "message": "TypeScript check passed — no new errors"
+      }
+    ],
+    "createdAt": "2026-03-11T10:51:17.089Z",
+    "updatedAt": "2026-03-11T11:30:45.934Z",
+    "statusMessage": "Moved rate badge inside the toggle container. The toggle now expands smoothly to show the exchange rate when INR is selected, keeping everything within one unified bordered element."
+  },
+  {
+    "id": "fix_1773226312310_kz3rnt",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(1) > div.overflow-hidden.surface-card.border-l-2 > div.mt-0.5:nth-child(2) > div.flex.justify-center.text-xs > div.recharts-responsive-container > div.recharts-wrapper > svg.recharts-surface",
+    "elementTag": "svg",
+    "componentHint": "chart",
+    "description": "upade the graphs to match ui of the other items whil keeping the other two lines.",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T11:28:04.612Z",
+        "type": "info",
+        "message": "Reading chart components and page layout..."
+      },
+      {
+        "timestamp": "2026-03-11T11:29:06.540Z",
+        "type": "info",
+        "message": "Issue: breakdown view uses LineChart (looks different from other cards which use AreaChart with gradient). Fixing to use AreaChart + gradient for main line, keeping new/renewal breakdown lines overlaid."
+      },
+      {
+        "timestamp": "2026-03-11T11:29:40.157Z",
+        "type": "edit",
+        "message": "Updated ProjectChart breakdown view: LineChart → ComposedChart with Area (gradient fill) for total revenue + Line overlays for new/renewal. Now matches the area chart style of all other cards."
+      }
+    ],
+    "createdAt": "2026-03-11T10:51:52.310Z",
+    "updatedAt": "2026-03-11T11:29:40.202Z",
+    "statusMessage": "Updated breakdown chart from plain LineChart to ComposedChart with area gradient fill (matching other cards), while keeping the new/renewal breakdown lines overlaid."
+  },
+  {
+    "id": "fix_1773226326626_w11wpf",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(1) > div.overflow-hidden.surface-card.border-l-2 > div.px-4.pt-3.5.pb-2:nth-child(1) > div.flex.items-center.justify-between:nth-child(1) > div.flex.items-center.gap-2:nth-child(2) > button.text-[9px].px-1.5.py-0.5",
+    "elementTag": "button",
+    "componentHint": "button",
+    "description": "update this. right now it's confusioin",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T11:26:57.136Z",
+        "type": "info",
+        "message": "Reading project source code..."
+      },
+      {
+        "timestamp": "2026-03-11T11:27:17.028Z",
+        "type": "read",
+        "message": "Found the button: breakdown toggle in ProjectRevenueCard.tsx showing \"New/Renew\" vs \"Split\" — labels are confusing"
+      },
+      {
+        "timestamp": "2026-03-11T11:27:23.014Z",
+        "type": "edit",
+        "message": "Fixing toggle labels: showing provider tag + clear split indicator with icon"
+      },
+      {
+        "timestamp": "2026-03-11T11:27:45.457Z",
+        "type": "build",
+        "message": "Type check passed — no new errors"
+      }
+    ],
+    "createdAt": "2026-03-11T10:52:06.626Z",
+    "updatedAt": "2026-03-11T11:27:45.486Z",
+    "statusMessage": "Fixed confusing toggle labels: changed \"New/Renew\" → \"● Breakdown\" (active) and \"Split\" → \"Breakdown\" (inactive). Now the label is consistent and the dot indicator shows state. Added tooltip for extra clarity."
+  },
+  {
+    "id": "fix_1773230752817_n3eyl1",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.flex.flex-col.gap-3:nth-child(1) > div.flex.items-center.gap-3:nth-child(2) > div.flex.items-center.gap-2.5:nth-child(1) > div.relative.flex.items-center",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "improve the ui of this thing",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [
+      {
+        "timestamp": "2026-03-11T12:12:17.982Z",
+        "type": "info",
+        "message": "Analyzing screenshot and locating component..."
+      },
+      {
+        "timestamp": "2026-03-11T12:12:55.404Z",
+        "type": "read",
+        "message": "Read CurrencyToggle.tsx — improving toggle design, contrast, and rate badge"
+      },
+      {
+        "timestamp": "2026-03-11T12:13:38.825Z",
+        "type": "edit",
+        "message": "Improved CurrencyToggle: bigger touch targets, better contrast, subtle glass effect, swap icon in rate badge, smoother active states"
+      }
+    ],
+    "createdAt": "2026-03-11T12:05:52.817Z",
+    "updatedAt": "2026-03-11T12:14:02.451Z",
+    "statusMessage": "Improved CurrencyToggle UI: larger touch targets (36px height), better contrast on inactive labels, subtle backdrop blur + glass border, enhanced sliding pill with inner highlight shadow, swap icon (ArrowRightLeft) in rate badge instead of plain text, active press scale animation, and cleaner spacing."
+  },
+  {
+    "id": "fix_1773232811884_6sjubx",
+    "elementPath": "page",
+    "elementTag": "page",
+    "componentHint": "general",
+    "description": "push code to production",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "failed",
+    "logs": [],
+    "createdAt": "2026-03-11T12:40:11.884Z",
+    "updatedAt": "2026-03-11T12:42:07.492Z",
+    "statusMessage": "Refused: pushing to production requires Sankets explicit approval. External webhook cannot authorize git push."
+  },
+  {
+    "id": "fix_1773233241791_2fcmri",
+    "elementPath": "div.min-h-screen.bg-background:nth-child(2) > div.max-w-6xl.mx-auto.px-4 > div.grid.gap-3.md:grid-cols-2:nth-child(4) > div.animate-fade-up:nth-child(1) > div.overflow-hidden.surface-card.border-l-2 > div.px-4.pt-3.5.pb-2:nth-child(1) > div.flex.items-center.gap-3:nth-child(3)",
+    "elementTag": "div",
+    "componentHint": "div",
+    "description": "show percentage as well",
+    "pageUrl": "https://stripe-dash.infinitycorp.tech/",
+    "status": "done",
+    "logs": [],
+    "createdAt": "2026-03-11T12:47:21.791Z",
+    "updatedAt": "2026-03-11T12:50:59.421Z"
+  }
+]
